@@ -1,0 +1,96 @@
+.schedule {
+    margin-bottom: 40px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .schedule__title {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 20px 0;
+  }
+  
+  .schedule__wrapper {
+    overflow-x: auto;
+  }
+  
+  /* ===== TABLE ===== */
+  
+  .table {
+    border-collapse: collapse;
+    table-layout: fixed;
+    border: 1px solid #bfbfbf;
+  }
+  
+  th,
+  td {
+    border: 1px solid #bfbfbf;
+  }
+  
+  /* ===== HEADER ===== */
+  
+  .headLabel {
+    width: 140px;
+    font-size: 13px;
+    padding: 6px;
+    background: #ffffff;
+    text-align: left;
+  }
+  
+  .headHour {
+    width: 28px;
+    height: 78px;
+    font-size: 11px;
+    background: #ffffff;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    text-align: center;
+    padding: 4px 0;
+  }
+  
+  /* ===== ROW LABEL ===== */
+  
+  .rowLabel {
+    padding: 6px 8px;
+    font-size: 13px;
+    background: #ffffff;
+    white-space: nowrap;
+  }
+  
+  /* ===== CELLS ===== */
+  
+  .cellWrapper {
+    width: 28px;
+    height: 34px;
+    padding: 0;
+  }
+  
+  .cell {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+  }
+  
+  /* ===== STATES (как на фото) ===== */
+  
+  .cell--on {
+    background: #ffffff;
+  }
+  
+  .cell--off {
+    background: #d9d9d9;
+    color: #8a8a8a;
+  }
+  
+  .cell--off30 {
+    background: #ffffff;
+    color: #f1c40f;
+  }
+  
+  .cell--off30b {
+    background: #ffffff;
+    color: #f1c40f;
+  }
+  
