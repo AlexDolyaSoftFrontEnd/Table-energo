@@ -1,0 +1,114 @@
+[
+    {
+      "label": "Понедельник",
+      "hours": [
+        "off","off","off",
+        "on","on","on",
+        "off30","off30",
+        "on","on","on","on",
+        "off","off",
+        "on","on",
+        "off30b","off30b",
+        "on","on",
+        "off","off",
+        "on","on"
+      ]
+    },
+    {
+      "label": "Вторник",
+      "hours": [
+        "on","on","off",
+        "off","off",
+        "on","on",
+        "off30","off30",
+        "on","on","on",
+        "off","off",
+        "on","on",
+        "off30b","off30b",
+        "on","on",
+        "off","off",
+        "on","on"
+      ]
+    },
+    {
+      "label": "Среда",
+      "hours": [
+        "on","on","on",
+        "off","off",
+        "on","on",
+        "off30","off30",
+        "on","on","off",
+        "off","on",
+        "on","on",
+        "off30b","off30b",
+        "on","on",
+        "off","off",
+        "on","on"
+      ]
+    },
+    {
+      "label": "Четверг",
+      "hours": [
+        "off","off","on",
+        "on","on",
+        "off","off",
+        "on","on",
+        "off30","off30",
+        "on","on",
+        "off","off",
+        "on","on",
+        "off30b","off30b",
+        "on","on",
+        "off","off"
+      ]
+    },
+    {
+      "label": "Пятница",
+      "hours": [
+        "on","on","off",
+        "off","on",
+        "on","on",
+        "off30","off30",
+        "on","on","on",
+        "off","off",
+        "on","on",
+        "off30b","off30b",
+        "on","on",
+        "off","off",
+        "on","on"
+      ]
+    },
+    {
+      "label": "Суббота",
+      "hours": [
+        "on","on","on",
+        "on","off",
+        "off","on",
+        "on","on",
+        "off30","off30",
+        "on","on",
+        "off","off",
+        "on","on",
+        "off30b","off30b",
+        "on","on",
+        "on","on"
+      ]
+    },
+    {
+      "label": "Воскресенье",
+      "hours": [
+        "on","on","on",
+        "on","on",
+        "on","on",
+        "on","on",
+        "off30","off30",
+        "on","on",
+        "on","on",
+        "off30b","off30b",
+        "on","on",
+        "on","on",
+        "on","on"
+      ]
+    }
+  ]
+  
